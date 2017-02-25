@@ -12,7 +12,7 @@ The rest of this document assumes that you extracted/cloned to ${KAI_HOME}.
 
 Usual Cmake use:
 
-     $ mkdir build && cd build && cmake .. && make
+     $ cd ${KAI_HOME} && mkdir build && cd build && cmake .. && make
 
 KAI doesn't install anything anywhere and requires no specials permissions. Remove it with entirely with 
 
