@@ -14,7 +14,11 @@ Usual Cmake use:
 
      $ mkdir build && cd build && cmake .. && make
 
-KAI doesn't install anything anywhere. Remove it with entirely with *rm -rf ${KAIOME}. Add Include and Lib by adding ${KAI_HOME}/Incude and /Lib respective;y.
+KAI doesn't install anything anywhere. Remove it with entirely with 
+
+     rm -rf ${KA_HOME}
+
+ Add Include and Lib by adding *${KAI_HOME}/Incude* and *${KAI_HOME}/Lib* respectivey.
 
 ## Examples
 
