@@ -1,0 +1,1 @@
+This page will describe how to register a class in a Registry.
