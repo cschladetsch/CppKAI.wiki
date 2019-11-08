@@ -34,4 +34,4 @@ TBD.
 
 ## Tests
 
-See [Tests](https://github.com/cschladetsch/KAI/tree/master/Source/Test).
+See [Tests](Source/Tests).
